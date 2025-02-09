@@ -11,7 +11,7 @@ It must contains 'm' - it's a text on which module will trigger
 'filters' - just filters. If at least one fails to execute, the trigger won't run.
 
 ## Actions
-there is four action types:
+there are four action types:
 
 * "answer" - most primitive action type. Module will reply to message sender with text in data["text"] field
 * "invoke" - will execute any commands in userbot. Trigger must contain "command" field in action.data. "args" can be given in the field of the same name
